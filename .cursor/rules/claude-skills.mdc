@@ -1,0 +1,13 @@
+---
+description: Consultar skills de .claude para RN/Expo y tareas relacionadas en home-app
+alwaysApply: true
+---
+
+# Skills del proyecto (.claude/skills)
+
+Para cambios en **home-app**, consultar y seguir los `SKILL.md` (y referencias enlazadas) en:
+
+- **`.claude/skills/react-native-best-practices/`** — rendimiento (FPS, TTI, bundle, memoria), listas, animaciones, profiling, etc.
+- **`.claude/skills/expo-best-practices/`** — índice con sub-skills bajo `skills/` (native UI, API routes, CI/CD EAS, deployment, dev client, Tailwind, upgrades, data fetching, etc.)
+
+Elige la skill o sub-skill que corresponda al tema (por ejemplo CI/CD vs. UI). Lee el archivo antes de proponer patrones que puedan contradecir esas guías.
